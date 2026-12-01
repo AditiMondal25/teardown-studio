@@ -48,6 +48,17 @@
 <!-- ABOUT THE PROJECT -->
 ## About The Project
 
+<div align="center">
+  <a href="./teardown-studio-promo.mp4">
+    <img src="./assets/teardown-demo.gif" alt="TearDown Studio interactive walkthrough demo" width="100%" />
+  </a>
+  <p>
+    <a href="./teardown-studio-promo.mp4"><strong>Watch Full 1080p Promo Video (MP4)</strong></a>
+    &middot;
+    <a href="https://teardown-studio-xi.vercel.app"><strong>Try Live Interactive App</strong></a>
+  </p>
+</div>
+
 **TearDown Studio** brings **Project 1: Product Teardown & Redesign** to life as an interactive, hiring-manager-ready web application. It demonstrates four core product management skills—**User Research**, **Problem Framing**, **Figma Wireframing**, and **RICE Prioritization**—through a teardown of **FreshCart**, a daily 15-minute grocery delivery app.
 
 What the case study demonstrates:
