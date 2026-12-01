@@ -1,0 +1,66 @@
+/* hallmark: v2.0.0 | theme: editorial-paper | genre: editorial | scope: case-study-app */
+/* critique: warm paper surface, crisp ink hierarchy, single vermilion signal, zero nested-card clutter */
+@import "tailwindcss";
+
+:root {
+  --bg-paper: #f7f5f0;
+  --bg-surface: #ffffff;
+  --bg-canvas: #eceae3;
+  --bg-canvas-dot: #d6d3c9;
+  --ink-primary: #141413;
+  --ink-secondary: #52514c;
+  --ink-muted: #78766f;
+  --border-hairline: #e2dfd7;
+  --border-strong: #c8c4b8;
+  --signal-accent: #d9480f;
+  --signal-accent-soft: #fff1eb;
+  --signal-teal: #0f766e;
+  --signal-teal-soft: #ecfdf5;
+  --signal-amber: #b45309;
+  --signal-amber-soft: #fffbeb;
+  --font-display: "Instrument Serif", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+html,
+body {
+  overflow-x: clip;
+  background-color: var(--bg-paper);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.figma-canvas-bg {
+  background-color: var(--bg-canvas);
+  background-image: radial-gradient(var(--bg-canvas-dot) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--signal-accent);
+  outline-offset: 2px;
+  transition: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
